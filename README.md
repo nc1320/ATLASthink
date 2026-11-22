@@ -28,7 +28,7 @@ The original version of Atlas.
 - Fixed, pre-written responses
 - Dedicated **Help**, **Exit** and **Stop** controls
 
-### Atlas Think *(Beta)*
+### [Atlas Think](https://nc1320.github.io/ATLASthink/) *(Beta)*
 A new version of Atlas that uses **AI** to answer questions.
 
 - **AI-generated replies**, supporting a far wider range of questions
