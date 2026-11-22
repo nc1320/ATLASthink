@@ -34,7 +34,7 @@ A new version of Atlas that uses **AI** to answer questions.
 - **AI-generated replies**, supporting a far wider range of questions
 - **Conversation memory**, allowing follow-up questions that build on earlier messages
 - **Spoken replies** through text-to-speech
-- **Searches the web and wikipedia** on supported platforms with supported prompts
+- **Searches the web and Wikipedia** on supported platforms with supported prompts
 
 ---
 
