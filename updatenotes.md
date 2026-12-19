@@ -6,10 +6,10 @@
 
 
 
-# **New Features:**
+# **New Features:** 
 
-**➤ The stop buttons actually stop the generation**
+**➤ The stop buttons actually stop the generation 🛑**
 
-**➤ Atlas can search the web and Wikipedia**
+**➤ Atlas can search the web and Wikipedia 🌐** 
 
-**➤ There is now a timer so you can see how long atlas takes to respond** (gulpp)
+**➤ There is now a timer so you can see how long atlas takes to respond ⏲️** (gulpp)
