@@ -33,7 +33,7 @@ A new version of Atlas that uses **AI** to answer questions.
 
 - **AI-generated replies**, supporting a far wider range of questions
 - **Conversation memory**, allowing follow-up questions that build on earlier messages
-- **Spoken replies** through text-to-speech
+- **Spoken replies** through text-to-speech on TurboWarp (coming soon to web)
 - **Searches the web and Wikipedia** on supported platforms with supported prompts
 
 ---
