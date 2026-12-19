@@ -35,10 +35,11 @@ A new version of Atlas that uses **AI** to answer questions.
 - **Conversation memory and context**, allowing follow-up questions that build on earlier messages
 - **Spoken replies** through text-to-speech on TurboWarp (coming soon to web)
 - **Searches the web and Wikipedia** on supported platforms with supported prompts
+- **Four Models** it can use for efficiency and speed.
 
 ---
 
-## Running Atlas Think
+## Running Atlas Think in TurboWarp
 
 Atlas Think runs in [TurboWarp](https://turbowarp.org), a free Scratch editor that works in any modern web browser.
 
